@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>본인인증</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <div th:if="${mockMode}" class="mock-badge">Mock 모드</div>
+        <h1>본인인증</h1>
+        <p>NICE 본인인증을 진행합니다.</p>
+        <p class="description" th:unless="${mockMode}">아래 버튼을 클릭하면 NICE 본인인증 팝업이 열립니다.</p>
+        <p class="description" th:if="${mockMode}">Mock 모드: 버튼 클릭 시 더미 데이터로 인증 완료 처리됩니다.</p>
+
+        <input type="hidden" id="authUrl" th:value="${authUrl}">
+
+        <button type="button" class="btn btn-primary" onclick="openNiceAuth()">
+            본인인증 시작
+        </button>
+    </div>
+
+    <script th:src="@{/js/nice-auth.js}"></script>
+</body>
+</html>

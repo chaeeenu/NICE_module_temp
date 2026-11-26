@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+nice:
+  client-id: ${NICE_CLIENT_ID:발급받은_CLIENT_ID}
+  client-secret: ${NICE_CLIENT_SECRET:발급받은_CLIENT_SECRET}
+  result-url: http://localhost:8080/auth/nice/callback
+  api-url: https://auth.niceid.co.kr
+  mock-enabled: true
