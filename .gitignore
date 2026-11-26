@@ -1,0 +1,15 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Claude Code session data
+.claude/
+
+# Log files
+*.log
+
+# Environment variables (may contain secrets)
+.env
